@@ -5,3 +5,5 @@ deploy到lambda上
 建立message api  
 設定webhook  
 將line channel token設定到lambda環境變數  
+
+IAM及cloudwatch設定  
