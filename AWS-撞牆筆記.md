@@ -9,7 +9,7 @@ line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 ### 實作練習
 [linebot + lambda 實作簡單echo service](https://github.com/qqdog1/aws-note/wiki/Linebot-&-AWS-lambda-&-Java)  
 lambda call another lambda  
-lambda + dynamoDB  
+lambda + dynamoDB(dynamoDB connection可以設定keep alive)  
 
 ### 測試結果
 在line上發送訊息後會應極慢，多數情況根本沒echo(截圖and log)  
