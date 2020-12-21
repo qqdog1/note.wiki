@@ -1,6 +1,4 @@
-# AWS 撞牆筆記
 
-----------
 ## 原定練習計畫
 利用lambda + dynamoDB 建一個linebot  
 主要是為了體驗lambda
