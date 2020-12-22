@@ -1,0 +1,1 @@
+- [Python 相關資料](https://github.com/qqdog1/note/wiki/Python-%E7%9B%B8%E9%97%9C%E8%B3%87%E6%96%99)
