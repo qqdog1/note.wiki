@@ -1,5 +1,8 @@
 pipenv  
 
+multi processing & multi threading  
+https://www.maxlist.xyz/2020/03/15/python-threading/  
+
 thread queue lock 種種  
 https://blog.gtwang.org/programming/python-threading-multithreaded-programming-tutorial/  
 
