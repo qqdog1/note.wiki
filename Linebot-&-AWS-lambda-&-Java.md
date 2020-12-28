@@ -27,9 +27,15 @@ https://docs.aws.amazon.com/lex/latest/dg/gs-bp-create-lambda-function.html
 必須要有在 Allow: arn:aws:logs:*:xxx:log-group:\* 下可以logs:CreateLogGroup  
 log group內要可以logs:CreateLogStream  
 log stream內要可以logs:PutLogEvents  
+如下圖  
+![](https://github.com/qqdog1/note/blob/main/aws_lambda_java/1609145332167.jpg)  
 
+若沒權限請至IAM設定  
+IAM -> Roles -> 選到上面設定的executor  
+設定權限  
 
 ### 4. 部屬自己寫的java code為lambda function  
+在畚箕
 
 ### 5. 設定及讀取lambda環境變數  
 
