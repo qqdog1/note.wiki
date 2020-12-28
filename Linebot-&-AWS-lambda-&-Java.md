@@ -48,6 +48,7 @@ edit handler -> name.qd.lambdaTest.BotEntry::handleRequest
 ### 5. 設定及讀取lambda環境變數  
 edit Environment variables  
 add CHANNEL_ACCESS_TOKEN 輸入line message api提供的token  
+執行下面第6步前可以先亂打  
 跑看看測試  
 
 上面做完  
@@ -55,13 +56,21 @@ add CHANNEL_ACCESS_TOKEN 輸入line message api提供的token
 確定都可以再繼續下面最後步驟  
 
 ### 6. 設定line messaging api webhook到api gateway  
+到Line Developers申請帳號  
+create new Providers, type為messaging api  
+產生Channel access token貼到上面lambda環境變數裡  
+Auto-reply messages右邊有一個Edit點下去  
+設定成聊天機器人  
+Webhook URL 貼上api gateway的位置  
 
-用java寫一個linebot echo function  
-deploy到lambda上  
-用api-gateway指到這個lambda function  
+掃QRcode或是用ID加入這個linebot  
+送訊息看看  
 
-建立message api  
-設定webhook  
-將line channel token設定到lambda環境變數  
+結果是失敗的  
+但將程式改成送reply前，叫lineMessagingClient做些事情  
+例如加入下面程式碼  
+lineMessagingClient.getBotInfo().get().getBasicId()  
+https://github.com/qqdog1/note/blob/main/aws_lambda_java/BotEntry2.java  
+BOT會有機會順利運作  
+目前原因不明 未解  
 
-IAM及cloudwatch設定  
