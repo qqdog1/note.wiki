@@ -1,6 +1,6 @@
 
 ## 原定練習計畫
-利用lambda + dynamoDB 建一個linebot  
+利用Jave + lambda + dynamoDB 建一個linebot  
 主要是為了體驗lambda
 
 ### 原定架構
@@ -15,14 +15,14 @@ lambda + dynamoDB(dynamoDB connection可以設定keep alive)
 在line上發送訊息後會應極慢，多數情況根本沒echo(截圖and log)  
 
 ----------
-## 修改後練習計畫  
+## 修改後練習計畫1  
 依上述方式建立完的linebot會掉訊息  
 可能是因為建立linebot service的instance的時間太長?  
 或是跟lambda的執行生命週期有關  
 決定先把linebot service移到ec2上  
 但為了練習lambda所以字串加工這段留在lambda  
 
-### 修改後架構
+### 修改後架構  
 line messaging api <-> ec2 <-> lambda <-> dynamoDB  
 
 ### 實作練習  
@@ -45,6 +45,15 @@ load balance + ec2 + ACM
 解法直接用pure spring boot + linebot sdk  
 自己解訊息不管header硬做  
 
+------------
+## 修改後練習計畫2  
+後來花了一些時間學python  
+使用python建了一個 linebot on lambda  
+竟然完全沒問題  
+預計再改回原來架構  
+但語言改成python  
+
+------------
 ### 其他想試的  
 github -> aws codeDeploy -> ec2  
 github -> aws codeDeploy -> lambda  
