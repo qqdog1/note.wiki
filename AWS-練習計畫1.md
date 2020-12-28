@@ -1,3 +1,7 @@
+因為AWS及LINE Developers UI經常改版  
+下列文件僅列出步驟不截圖  
+大致方向正確就可以完成  
+依照圖片一步一步反而讓這筆記馬上沒用  
 
 ## 原定練習計畫
 利用java+ lambda + dynamoDB 建一個linebot  
