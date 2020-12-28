@@ -1,15 +1,15 @@
 
 ## 原定練習計畫
-利用Jave + lambda + dynamoDB 建一個linebot  
+利用java+ lambda + dynamoDB 建一個linebot  
 主要是為了體驗lambda
 
 ### 原定架構
 line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 
 ### 實作練習
-[linebot + lambda(Java) 實作簡單echo service](https://github.com/qqdog1/aws-note/wiki/Linebot-&-AWS-lambda-&-Java)  
-lambda(Java) call another lambda  
-lambda(Java) + dynamoDB(dynamoDB connection可以設定keep alive)  
+[linebot + lambda(java) 實作簡單echo service](https://github.com/qqdog1/aws-note/wiki/Linebot-&-AWS-lambda-&-Java)  
+lambda(java) call another lambda  
+lambda(java) + dynamoDB(dynamoDB connection可以設定keep alive)  
 
 ### 測試結果
 在line上發送訊息後會應極慢，多數情況根本沒echo(截圖and log)  
@@ -52,6 +52,15 @@ load balance + ec2 + ACM
 竟然完全沒問題  
 預計再改回原來架構  
 但語言改成python  
+
+### 練習架構  
+維持最開始的架構  
+line messaging api <-> api-gateway <-> lambda <-> dynamoDB
+
+### 實作練習  
+linebot + lambda(python) 實作簡單echo service  
+lambda(python) call another lambda  
+lambda(python) + dynamoDB(dynamoDB connection可以設定keep alive)  
 
 ------------
 ### 其他想試的  
