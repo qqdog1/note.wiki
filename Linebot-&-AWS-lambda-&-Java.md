@@ -9,10 +9,25 @@
 ------------
 
 ### 1. 建立一個lambda function  
+https://docs.aws.amazon.com/lex/latest/dg/gs-bp-create-lambda-function.html  
+依照文件建立一個lambda function  
+會要建立一個新的executor或是選用現存的executor  
+測試看log  
 
 ### 2. 設定api-gateway trigger lambda function  
+直接用畫面建立一個trigger  
+選api gateway  
+設定好馬上就work了  
+可以在點進去api gateway的設定  
+針對這個api看要開GET POST還是什麼的  
+最重要是改完要按**Deploy API**才會生效  
   
 ### 3. 設定及查看cloudwatch  
+查看lambda function -> permissions -> Resource summary -> By action or By resource  
+必須要有在 Allow: arn:aws:logs:*:xxx:log-group:\* 下可以logs:CreateLogGroup  
+log group內要可以logs:CreateLogStream  
+log stream內要可以logs:PutLogEvents  
+
 
 ### 4. 部屬自己寫的java code為lambda function  
 
