@@ -1,19 +1,21 @@
 因為AWS及LINE Developers UI經常改版  
 下列文件僅列出步驟不截圖  
 大致方向正確就可以完成  
-依照圖片一步一步反而讓這筆記馬上沒用  
+依照圖片一步一步反而讓這筆記在上述服務改版後就沒用  
 
 ## 原定練習計畫
 利用java+ lambda + dynamoDB 建一個linebot  
-主要是為了體驗lambda
+主要是為了體驗lambda  
 
 ### 原定架構
 line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 
 ### 實作練習
+在本機測試lambda(java) function  
 [linebot + lambda(java) 實作簡單echo service](https://github.com/qqdog1/aws-note/wiki/Linebot-&-AWS-lambda-&-Java)  
 lambda(java) call another lambda  
 lambda(java) + dynamoDB(dynamoDB connection可以設定keep alive)  
+封裝程式大小超過10MB上S3解法  
 
 ### 測試結果
 在line上發送訊息後會應極慢，多數情況根本沒echo(截圖and log)  
@@ -62,9 +64,11 @@ load balance + ec2 + ACM
 line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 
 ### 實作練習  
+在本機測試lambda(python) function  
 linebot + lambda(python) 實作簡單echo service  
 lambda(python) call another lambda  
 lambda(python) + dynamoDB(dynamoDB connection可以設定keep alive)  
+封裝程式大小超過10MB上S3解法  
 
 ------------
 ### 其他想試的  
