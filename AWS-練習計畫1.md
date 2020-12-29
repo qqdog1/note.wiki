@@ -15,7 +15,7 @@ line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 [linebot + lambda(java) 實作簡單echo service](https://github.com/qqdog1/aws-note/wiki/Linebot-&-AWS-lambda-&-Java)  
 [lambda(java) call another lambda](https://github.com/qqdog1/note/wiki/Lambda-call-Lambda---java)   
 lambda(java) + dynamoDB(dynamoDB connection可以設定keep alive)   
-封裝程式大小超過10MB上S3解法  
+Java封裝程式大小超過10MB要放到lambda上必須走S3解法  
 
 ### 測試結果
 在line上發送訊息後會應極慢，多數情況根本沒echo(截圖and log)  
@@ -68,7 +68,7 @@ line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 linebot + lambda(python) 實作簡單echo service  
 lambda(python) call another lambda  
 lambda(python) + dynamoDB(dynamoDB connection可以設定keep alive)  
-封裝程式大小超過10MB上S3解法  
+Python封裝程式大小超過10MB要上lambda必須走S3解法  
 
 ------------
 ### 其他想試的  
