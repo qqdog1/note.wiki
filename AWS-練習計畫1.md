@@ -13,8 +13,8 @@ line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 ### 實作練習
 在本機測試lambda(java) function  
 [linebot + lambda(java) 實作簡單echo service](https://github.com/qqdog1/aws-note/wiki/Linebot-&-AWS-lambda-&-Java)  
-lambda(java) call another lambda  
-lambda(java) + dynamoDB(dynamoDB connection可以設定keep alive)  
+[lambda(java) call another lambda](https://github.com/qqdog1/note/wiki/Lambda-call-Lambda---java)   
+lambda(java) + dynamoDB(dynamoDB connection可以設定keep alive)   
 封裝程式大小超過10MB上S3解法  
 
 ### 測試結果
