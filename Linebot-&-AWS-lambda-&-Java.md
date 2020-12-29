@@ -68,6 +68,7 @@ Webhook URL 貼上api gateway的位置
 掃QRcode或是用ID加入這個linebot  
 送訊息看看  
 
+----------------------
 結果是失敗的  
 但將程式改成送reply前，叫lineMessagingClient做些事情  
 例如加入下面程式碼  
