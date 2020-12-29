@@ -70,6 +70,8 @@ Webhook URL 貼上api gateway的位置
 
 ----------------------
 結果是失敗的  
+自行家幾行log會發現程式都有順利執行  
+但就是沒有回覆  
 但將程式改成送reply前，叫lineMessagingClient做些事情  
 例如加入下面程式碼  
 lineMessagingClient.getBotInfo().get().getBasicId()  
