@@ -18,7 +18,7 @@ line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 Java封裝程式大小超過10MB要放到lambda上必須走S3解法  
 
 ### 測試結果
-在line上發送訊息後會應極慢，多數情況根本沒echo(截圖and log)  
+在line上發送訊息後會應極慢，多數情況根本沒echo
 
 ----------
 ## 修改後練習計畫1  
