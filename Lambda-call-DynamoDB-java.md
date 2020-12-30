@@ -5,7 +5,7 @@
 -------------------
 
 ### 1. Java code  
-pom及簡單範例程式如下
+pom及簡單範例程式如下  
 https://github.com/qqdog1/note/blob/main/aws_lambda_java/l2ddb/pom.xml  
 https://github.com/qqdog1/note/blob/main/aws_lambda_java/l2ddb/LambdaDynamo.java  
 https://github.com/qqdog1/note/blob/main/aws_lambda_java/l2ddb/Person.java  
