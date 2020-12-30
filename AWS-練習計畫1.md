@@ -33,7 +33,7 @@ line messaging api <-> ec2 <-> lambda <-> dynamoDB
 
 ### 實作練習  
 [在ec2上建立linebot server - java](https://github.com/qqdog1/note/wiki/Linebot-&-ec2---java)  
-ec2 call lambda - java  
+ec2 invoke lambda - java  
 
 ### 遭遇問題  
 ec2上的web server沒有憑證  
