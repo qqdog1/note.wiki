@@ -74,3 +74,4 @@ Python封裝程式大小超過10MB要上lambda必須走S3解法
 ### 其他想試的  
 github -> aws codeDeploy -> ec2  
 github -> aws codeDeploy -> lambda  
+讀更多dynamoDB的設計和用法  
