@@ -32,8 +32,8 @@ Java封裝程式大小超過10MB要放到lambda上必須走S3解法
 line messaging api <-> ec2 <-> lambda <-> dynamoDB  
 
 ### 實作練習  
-在ec2上建立linebot server  
-ec2 call lambda  
+在ec2上建立linebot server - java  
+ec2 call lambda - java  
 
 ### 遭遇問題  
 ec2上的web server沒有憑證  
