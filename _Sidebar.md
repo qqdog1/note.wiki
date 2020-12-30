@@ -4,6 +4,7 @@
     - [Lambda call Lambda - Java](https://github.com/qqdog1/note/wiki/Lambda-call-Lambda---java)  
     - [Lambda call DynamoDB - Java](https://github.com/qqdog1/note/wiki/Lambda-call-DynamoDB-java)  
     - [Linebot & AWS EC2 & Java](https://github.com/qqdog1/note/wiki/Linebot-&-ec2---java)  
+    - [EC2 call Lambda - Java](https://github.com/qqdog1/note/wiki/EC2-invoke-lambda-function---java)
   - [AWS 相關資源](https://github.com/qqdog1/note/wiki/AWS-%E7%9B%B8%E9%97%9C%E8%B3%87%E6%BA%90)  
 ------------
 - [Python 筆記](https://github.com/qqdog1/note/wiki/Python-%E7%AD%86%E8%A8%98)  
