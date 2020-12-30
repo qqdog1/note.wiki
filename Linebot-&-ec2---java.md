@@ -4,5 +4,5 @@
 #### 4. ec2設定https
 #### 5. bad practice, work around直接用api gateway接ec2  
 #### 6. 發現ec2收到line webhook來的訊息少了header  
-#### 7. 改用pure spring boot + linebot sdk
+#### 7. 改用pure spring boot + linebot sdk自己接訊息避開header檢查  
 -----------------------------
