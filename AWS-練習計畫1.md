@@ -74,5 +74,6 @@ Python封裝程式大小超過10MB要上lambda必須走S3解法
 ### 其他想試的  
 github -> aws codeDeploy -> ec2  
 github -> aws codeDeploy -> lambda  
+自己控的話可以試aws cli deploy  
 讀更多dynamoDB的設計和用法  
 dynamoDB與lambda間的connection說可以設定成keep alive  
