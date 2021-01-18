@@ -64,7 +64,7 @@ load balance + ec2 + ACM
 line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 
 ### 實作練習  
-在本機測試lambda(python) function  
+[在本機測試lambda(python) function](https://github.com/qqdog1/note/wiki/run-lambda-locally---python)  
 linebot + lambda(python) 實作簡單echo service  
 lambda(python) call another lambda  
 lambda(python) + dynamoDB(dynamoDB connection可以設定keep alive)  
