@@ -67,7 +67,7 @@ line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 ### 實作練習  
 [在本機測試lambda(python) function](https://github.com/qqdog1/note/wiki/run-lambda-locally---python)  
 [linebot + lambda(python) 實作簡單echo service](https://github.com/qqdog1/note/wiki/Linebot-&-AWS-lambda-&-Python)  
-lambda(python) call another lambda  
+[lambda(python) call another lambda](https://github.com/qqdog1/note/wiki/Lambda-call-Lambda---python)  
 lambda(python) + dynamoDB  
 lambda(python) -> dynamoDB 設定connection keep alive  
 Python封裝程式大小超過10MB要上lambda必須走S3解法  
