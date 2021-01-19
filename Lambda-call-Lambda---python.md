@@ -1,6 +1,7 @@
 #### 1. install boto3  
 #### 2. code and zip    
 #### 3. 設定IAM invoke權限  
+#### 4. 設定lambda環境變數  
 ---
 ### 1. install boto3  
 pip install boto3  
@@ -16,3 +17,6 @@ zip的時候注意, boto3的程式可以不用包, 那是AWS的內建了
 
 ### 3. 設定IAM invoke權限  
 lambda invoke 權限記得開  
+
+### 4. 設定lambda環境變數  
+範例程式是linebot要設定token and secret  
