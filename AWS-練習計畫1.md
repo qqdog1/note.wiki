@@ -15,6 +15,7 @@ line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 [linebot + lambda(java) 實作簡單echo service](https://github.com/qqdog1/aws-note/wiki/Linebot-&-AWS-lambda-&-Java)  
 [lambda(java) call another lambda](https://github.com/qqdog1/note/wiki/Lambda-call-Lambda---java)   
 [lambda(java) + dynamoDB](https://github.com/qqdog1/note/wiki/Lambda-call-DynamoDB-java)    
+lambda(java) -> dynamoDB 設定connection keep alive  
 Java封裝程式大小超過10MB要放到lambda上必須走S3解法  
 
 ### 測試結果
@@ -67,7 +68,8 @@ line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 [在本機測試lambda(python) function](https://github.com/qqdog1/note/wiki/run-lambda-locally---python)  
 [linebot + lambda(python) 實作簡單echo service](https://github.com/qqdog1/note/wiki/Linebot-&-AWS-lambda-&-Python)  
 lambda(python) call another lambda  
-lambda(python) + dynamoDB(dynamoDB connection可以設定keep alive)  
+lambda(python) + dynamoDB  
+lambda(python) -> dynamoDB 設定connection keep alive  
 Python封裝程式大小超過10MB要上lambda必須走S3解法  
 
 ------------
