@@ -71,6 +71,7 @@ line messaging api <-> api-gateway <-> lambda <-> dynamoDB
 [lambda(python) + dynamoDB](https://github.com/qqdog1/note/wiki/Lambda-call-DynamoDB-python)  
 lambda(python) -> dynamoDB 設定connection keep alive  
 Python封裝程式大小超過10MB要上lambda必須走S3解法  
+lamdba deploy  
 
 ------------
 ### 其他想試的  
