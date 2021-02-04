@@ -10,6 +10,7 @@
     - [Lambda call Lambda - Python](https://github.com/qqdog1/note/wiki/Lambda-call-Lambda---python)  
     - [Lambda call DynamoDB - Python](https://github.com/qqdog1/note/wiki/Lambda-call-DynamoDB-python)
     - [lambda deploy using AWS SAM CLI](https://github.com/qqdog1/note/wiki/lambda-deploy-using-AWS-SAM-CLI)  
+    - [lambda deploy using aws code pipeline](https://github.com/qqdog1/note/wiki/lambda-deploy-using-aws-code-pipeline)
   - [AWS 相關資源](https://github.com/qqdog1/note/wiki/AWS-%E7%9B%B8%E9%97%9C%E8%B3%87%E6%BA%90)  
 ------------
 - [Python 筆記](https://github.com/qqdog1/note/wiki/Python-%E7%AD%86%E8%A8%98)  
