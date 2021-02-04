@@ -73,6 +73,7 @@ lambda(python) -> dynamoDB 設定connection keep alive
 Python封裝程式大小超過10MB要上lambda必須走S3解法  
 [lamdba deploy(SAM)](https://github.com/qqdog1/note/wiki/lambda-deploy-using-AWS-SAM-CLI)  
 lambda deploy from github actions  
+[lambda deploy using aws code pipeline](https://github.com/qqdog1/note/wiki/lambda-deploy-using-aws-code-pipeline)
 
 ------------
 ### 其他想試的  
