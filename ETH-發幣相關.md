@@ -13,6 +13,8 @@ https://www.youtube.com/c/%E6%88%B4%E5%AE%8F%E7%A9%8E/videos
 達成遊戲某條件自動發幣是否是寫在contract(in-game mining)  
 應該是讓遊戲call 什麼api打smart contract要幣??  
 
+BNB  
+https://etherscan.io/address/0xB8c77482e45F1F44dE1745F52C74426C631bDD52#code  
 USDT  
 https://etherscan.io/address/0xdac17f958d2ee523a2206206994597c13d831ec7#code  
 LINK  
@@ -21,3 +23,7 @@ UNISWAP
 https://etherscan.io/address/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984#code  
 MITH  
 https://etherscan.io/address/0x3893b9422cd5d70a81edeffe3d5a1c6a978310bb#code  
+USDC  
+https://etherscan.io/address/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48#code  
+BUSD  
+https://etherscan.io/address/0x4fabb145d64652a948d72533023f6e7a623c7c53#code  
