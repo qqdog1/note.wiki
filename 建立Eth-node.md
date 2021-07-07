@@ -36,10 +36,12 @@ Address: {0x190E3Ec90C83388D27467C148eDf2Ad14bE7f4bB}</code></pre>
 <pre><code>geth --http --http.api eth,net,web3,personal,web3,debug --http.corsdomain '*' --http.addr 127.0.0.1 --http.port 8545 --datadir . console</code></pre>
 for ropsten
 <pre><code>geth --ropsten --http --http.api eth,net,web3,personal,web3,debug --http.corsdomain '*' --http.addr 127.0.0.1 --http.port 8545 --datadir . console</code></pre>
-### 6. import account  
+### 6. import account(失敗)  
 若已經有address  
 不需要執行2,3,4步驟    
 將pkey存到一個檔案  
 <pre><code>geth --datadir . import account ./abc.txt</code></pre>  
 測試環境記得  
 <pre><code>geth --ropsten --datadir . import account ./abc.txt</code></pre>  
+### 7. light mode
+<pre><code>geth --syncmode light</code></pre>  
