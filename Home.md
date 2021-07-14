@@ -1,1 +1,1 @@
-Welcome to the aws-note wiki!
+Welcome to the note wiki!
