@@ -34,3 +34,6 @@ https://www.linkedin.com/pulse/how-mine-ropsten-testnet-ether-keir-finlow-bates/
 
 
 https://www.ethernodes.org/
+
+token操作  
+https://hackernoon.com/ethereum-token-development-using-java-and-web3j-an-overview-spas324r  
