@@ -37,3 +37,6 @@ https://www.ethernodes.org/
 
 token操作  
 https://hackernoon.com/ethereum-token-development-using-java-and-web3j-an-overview-spas324r  
+
+exchange structure  
+https://www.lynxanalytics.com/blog/understanding-the-structure-of-exchanges-on-the-ethereum-chain  
