@@ -1,3 +1,7 @@
+https://yulinchou.medium.com/2021-%E5%BB%BA%E7%AB%8B-erc721-%E6%A8%99%E6%BA%96%E6%99%BA%E8%83%BD%E5%90%88%E7%B4%84-%E4%B8%A6%E6%89%93%E9%80%A0%E8%87%AA%E5%B7%B1%E7%9A%84-nft-99afaca68530  
+https://www.frank.hk/blog/nft-smart-contract/  
+https://github.com/OpenZeppelin/openzeppelin-contracts
+
 發幣教學  
 https://blog.csdn.net/zgsdzczh/article/details/82793942
 
