@@ -2,6 +2,7 @@ https://zh.onflow.org/
 
 ## scan  
 https://flowscan.org/   
+https://testnet.flowscan.org/  
 https://flow-view-source.com/mainnet/  
 https://flow-view-source.com/testnet/  
 
