@@ -7,3 +7,5 @@ https://flow-view-source.com/testnet/
 
 ## wallet  
 https://port.onflow.org/  
+
+https://forum.onflow.org/
