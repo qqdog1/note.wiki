@@ -17,7 +17,7 @@
   - [Python 相關資料](https://github.com/qqdog1/note/wiki/Python-%E7%9B%B8%E9%97%9C%E8%B3%87%E6%96%99)  
 ------------
 Crypto
-- [ETH 相關](https://github.com/qqdog1/note/wiki/ETH-%E7%9B%B8%E9%97%9C)  
+- [ETH](https://github.com/qqdog1/note/wiki/ETH)  
   - [建立ETH Node](https://github.com/qqdog1/note/wiki/%E5%BB%BA%E7%AB%8BEth-node)
-- [BTC 相關](https://github.com/qqdog1/note/wiki/BTC%E7%9B%B8%E9%97%9C)
-- [FLOW 相關](https://github.com/qqdog1/note/wiki/FLOW%E7%9B%B8%E9%97%9C)
+- [BTC](https://github.com/qqdog1/note/wiki/BTC)
+- [FLOW](https://github.com/qqdog1/note/wiki/FLOW)
