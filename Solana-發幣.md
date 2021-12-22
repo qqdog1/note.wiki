@@ -1,4 +1,5 @@
 https://www.appcoda.com.tw/solana/  
+https://www.youtube.com/watch?v=1cn-HnG_yns  
 
 1. install rust  
 https://www.rust-lang.org/tools/install  
