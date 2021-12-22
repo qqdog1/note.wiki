@@ -3,3 +3,13 @@ solana
 
 Faucet  
 https://solfaucet.com/  
+
+發幣  
+
+
+發NFT
+
+
+wallet操作  
+
+
