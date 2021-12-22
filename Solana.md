@@ -4,6 +4,10 @@ solana
 Faucet  
 https://solfaucet.com/  
 
+Explorer  
+https://solscan.io/  
+https://explorer.solana.com/
+
 發幣  
 https://spl.solana.com/token
 
