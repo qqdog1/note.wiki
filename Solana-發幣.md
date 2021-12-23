@@ -24,6 +24,3 @@ follow官網文件
 
 其他一些安全機制之後研究  
 例如 關掉mint關掉burn  
-
-改名要去發PR  
-https://github.com/solana-labs/token-list  
