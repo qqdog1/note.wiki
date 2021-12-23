@@ -20,5 +20,6 @@ Crypto
 - [ETH](https://github.com/qqdog1/note/wiki/ETH)  
   - [建立ETH Node](https://github.com/qqdog1/note/wiki/%E5%BB%BA%E7%AB%8BEth-node)
 - [Solana](https://github.com/qqdog1/note/wiki/Solana)
+  - [Solana 發幣](https://github.com/qqdog1/note/wiki/Solana-%E7%99%BC%E5%B9%A3)
 - [BTC](https://github.com/qqdog1/note/wiki/BTC)
 - [FLOW](https://github.com/qqdog1/note/wiki/FLOW)
