@@ -1,4 +1,5 @@
 https://www.youtube.com/watch?v=1cn-HnG_yns  
+https://www.youtube.com/watch?v=L4WWQzOBNIg  
 
 1. install rust  
 https://www.rust-lang.org/tools/install  
