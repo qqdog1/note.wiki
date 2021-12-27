@@ -23,4 +23,4 @@ Crypto
   - [Solana 發幣](https://github.com/qqdog1/note/wiki/Solana-%E7%99%BC%E5%B9%A3)
 - [BTC](https://github.com/qqdog1/note/wiki/BTC)
 - [FLOW](https://github.com/qqdog1/note/wiki/FLOW)
-- [Game-Fi whitepaper survey](https://github.com/qqdog1/note/wiki/Game-fi-whitepaper-survey)
+- [Whitepaper survey](https://github.com/qqdog1/note/wiki/whitepaper-survey)
