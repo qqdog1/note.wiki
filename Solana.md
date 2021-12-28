@@ -14,6 +14,9 @@ https://spl.solana.com/token
 
 發NFT
 
+metaplex欄位介紹  
+https://medium.com/metaplex/metaplex-metadata-standard-45af3d04b541  
+
 
 wallet操作  
 
