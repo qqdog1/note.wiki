@@ -16,6 +16,7 @@ https://spl.solana.com/token
 
 metaplex欄位介紹  
 https://medium.com/metaplex/metaplex-metadata-standard-45af3d04b541  
+https://docs.phantom.app/integrating/tokens/non-fungible-tokens#token-metadata-program  
 
 
 wallet操作  
